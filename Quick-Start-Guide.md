@@ -53,3 +53,25 @@ The *make an API request to URL*, shown in the message above, can also be copied
 ![](http://i.imgur.com/fFlMkQ5.png)
 
 ![](http://i.imgur.com/KIkDNAN.png)
+
+Depending on your circumstances, you may also wish to change some of the other settings. The sending rate should be changed to match NationStates API requirements based on the content of your telegrams. Activating *Dry Run* will allow pyNSrecruit to compute which nations to send telegrams to, without sending any actual telegrams: this may be useful for testing your filters.
+
+Finally, you will need to save the current settings as a campaign. **Changing settings has no effect unless you save them to a campaign.**
+
+Click the *Save* button at the bottom of the list on the left, give the campaign a name, and click *OK*.
+
+![](http://i.imgur.com/tv6Hg2w.png)
+
+![](http://i.imgur.com/o2TyhqV.png)
+
+Giving a campaign the same name as an existing one will overwrite the original.
+
+Your pyNSrecruit window should now look something like this:
+
+![](http://i.imgur.com/W4zvec1.png)
+
+If you've followed all the instructions, you should be able to click *Start*, and pyNSrecruit will begin telegramming. Messages will appear in the log:
+
+![](http://i.imgur.com/Vhquqhd.png)
+
+You can save and load your campaigns to/from disk using the *File->Save* and *File->Load* commands.
