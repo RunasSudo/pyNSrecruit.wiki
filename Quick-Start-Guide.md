@@ -1,0 +1,37 @@
+pyNSrecruit is written in Python 3, so you will need to [install Python 3](https://www.python.org/downloads/windows/) in order to use it.
+
+Once you have installed Python 3 and launched pyNSrecruit, you will be presented with the pyNSrecruit main interface:
+
+![](http://i.imgur.com/4fg8nUb.png)
+
+The first step you need to take is to tell pyNSrecruit which nations to target, known to pyNSrecruit as an *inclusion filter*. pyNSrecruit can target nations based on a list (By Name, to target a specific group of nations), or based on recent happenings (By Action, to target founding, refoundings, etc.), and support is planned for other targets such as through the daily dumps.
+
+First, click the ‘+’ button on the right-hand side of the Filter Targets list:
+
+![](http://i.imgur.com/qk6MGXa.png)
+
+In this example, we will target newly founded nations. Select *Include* in the top dropdown box and *By Action* in the bottom dropdown box, then click *OK*:
+
+![](http://i.imgur.com/71vUvX2.png)
+
+Another window will open to allow you to configure the details of the specific filter. In this case, the only option is whether to target foundings or refoundings. Select *Nation Founding* and click *OK*:
+
+![](http://i.imgur.com/EeG0QLh.png)
+
+Using these settings, pyNSrecruit will attempt to telegram *all* recently founded nations. If you want to narrow down your criteria for telegram recipients, you can make use of *exclusion filters*. If a nation matches one or more exclusion filters, it will not be telegrammed.
+
+Click the ‘+’ button again and select *Exclude* in the top dropdown box and *By Category* in the bottom dropdown box, then click *OK*:
+
+![](http://i.imgur.com/HAqTYDD.png)
+
+The Exclude By Category configuration screen is much larger than that of Include By Action. The filter will match *all* nations which fall into one of the selected categories. If the *Invert filter* option is checked, the filter will match *all* nations which *do not* fall into one of the select categories.
+
+In this example, we will telegram all nations *except* those in the Democratic Socialists or Iron Fist Consumerists categories, i.e. we want to *exclude* nations in these two categories. Check the boxes for *Democratic Socialists* and *Iron Fist Consumerists*, and click *OK*:
+
+![](http://i.imgur.com/GsurGR8.png)
+
+The filters we have added should be visible in the Filter Targets list:
+
+![](http://i.imgur.com/qFM8thK.png)
+
+You can remove a filter by clicking it and pressing the ‘-’ button. You can reorder filters by selecting them and using the ‘^’ and ‘v’ buttons. Editing an existing filter is not currently possible, but is planned for a future release.
