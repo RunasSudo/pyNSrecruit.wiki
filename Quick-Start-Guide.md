@@ -35,3 +35,21 @@ The filters we have added should be visible in the Filter Targets list:
 ![](http://i.imgur.com/qFM8thK.png)
 
 You can remove a filter by clicking it and pressing the ‘-’ button. You can reorder filters by selecting them and using the ‘^’ and ‘v’ buttons. Editing an existing filter is not currently possible, but is planned for a future release.
+
+In order to actually telegram nations, you will need to [obtain a Client Key and create an API template](http://www.nationstates.net/pages/api.html#telegrams), and input the relevant details into the application.
+
+![](http://i.imgur.com/vojiM6a.png)
+
+The Client Key, shown in the telegram above from the NationStates Moderators, goes in the *Client Key* field.
+
+![](http://i.imgur.com/XeghnRa.png)
+
+The Telegram ID and Secret Key, shown in the message above, go in the *Telegram ID* and *Secret Key* fields, respectively.
+
+![](http://i.imgur.com/t4fnbIK.png)
+
+The *make an API request to URL*, shown in the message above, can also be copied and pasted into the *Get Settings from URL* dialog to automatically extract these details.
+
+![](http://i.imgur.com/fFlMkQ5.png)
+
+![](http://i.imgur.com/KIkDNAN.png)
